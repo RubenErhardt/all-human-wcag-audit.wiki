@@ -12,7 +12,7 @@ Dit houdt in dat sommige tekst of afbeeldingen slecht te zien zijn ten opzichte 
 Oplossing: Screen reader users rely on frame titles to describe the contents of frames. Dit betekent dat er geen titels zijn om het frame te beschrijven, Een titel is een belangrijk hulpmiddel voor schermlezergebruikers omdat het hen helpt de functie of het doel van het frame te begrijpen. dit zou je dus kunnen oplossen door het frame een titel te geven. _**title="example"**_
 
 **Form elements do not have associated labels**
-Oplossing: Labels ensure that form controls are announced properly by assistive technologies, like screen readers. Dit betekend dat labels ervoor zorgen dat screenreaders dingen als zoekbalk of quantity kan lezen. <label for="gebruikersnaam">Gebruikersnaam:</label> <input type="text" id="gebruikersnaam" name="gebruikersnaam">dit is een voorbeeld hoe je dit zou kunnen oplossen 
+Oplossing: Labels ensure that form controls are announced properly by assistive technologies, like screen readers. Dit betekend dat labels ervoor zorgen dat screenreaders dingen als zoekbalk of quantity kan lezen. <label for="gebruikersnaam"> Gebruikersnaam: </label> <input type="text" id="gebruikersnaam" name="gebruikersnaam"> dit is een voorbeeld hoe je dit zou kunnen oplossen 
 
 
 **Links do not have a discernible name**
