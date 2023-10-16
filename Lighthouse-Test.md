@@ -13,8 +13,6 @@ Oplossing: Screen reader users rely on frame titles to describe the contents of 
 
 **Form elements do not have associated labels**
 Oplossing: Labels ensure that form controls are announced properly by assistive technologies, like screen readers. Dit betekend dat labels ervoor zorgen dat screenreaders dingen als zoekbalk of quantity kan lezen. 
-<label for="gebruikersnaam"> Gebruikersnaam: </label> <input type="text" id="gebruikersnaam" name="gebruikersnaam">
-dit is een voorbeeld hoe je dit zou kunnen oplossen 
 
 
 **Links do not have a discernible name**
