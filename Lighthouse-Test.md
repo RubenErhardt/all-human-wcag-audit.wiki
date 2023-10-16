@@ -1,4 +1,4 @@
-<img src="https://github.com/RubenErhardt/all-human-wcag-audit/assets/144007147/92a6d0c3-841c-48d3-9012-43f79591c3eb"> width=100px>
+<img src="https://github.com/RubenErhardt/all-human-wcag-audit/assets/144007147/92a6d0c3-841c-48d3-9012-43f79591c3eb" width=100px>
 
 **[user-scalable="no"] is used in the <meta name="viewport"> element or the [maximum-scale] attribute is less than 5.** 
 Oplossing: Disabling zooming is problematic for users with low vision who rely on screen magnification to properly see the contents of a web page.
