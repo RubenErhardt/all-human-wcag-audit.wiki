@@ -24,13 +24,11 @@ Oplossing: Labels ensure that form controls are announced properly by assistive 
 **Links do not have a discernible name**
 Oplossing: Link text (and alternate text for images, when used as links) that is discernible, unique, and focusable improves the navigation experience for screen reader users. Dit betekent dat je unique duidelijke namen moet geven. 
 
-<!-- Duidelijk leesbare koppeling met unieke tekst -->
-<a href="https://www.voorbeeldwebsite.com" aria-label="Ga naar de voorbeeldwebsite">Voorbeeldwebsite</a>
 
-<!-- Duidelijk leesbare afbeelding met unieke alternatieve tekst -->
-<a href="https://www.voorbeeldwebsite.com">
+a href="https://www.voorbeeldwebsite.com" aria-label="Ga naar de voorbeeldwebsite">Voorbeeldwebsite</a 
+a href="https://www.voorbeeldwebsite.com"
     <img src="voorbeeldafbeelding.jpg" alt="Logo van de voorbeeldwebsite">
-</a>
+</a
 
 
 
