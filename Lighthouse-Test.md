@@ -14,9 +14,24 @@ Oplossing: Screen reader users rely on frame titles to describe the contents of 
 **Form elements do not have associated labels**
 Oplossing: Labels ensure that form controls are announced properly by assistive technologies, like screen readers. Dit betekend dat labels ervoor zorgen dat screenreaders dingen als zoekbalk of quantity kan lezen. 
 
+<label for="zoekbalk">Zoekbalk:</label>
+<input type="text" id="zoekbalk" name="zoekbalk">
+
+<label for="quantity">Aantal:</label>
+<input type="number" id="quantity" name="quantity">
+
 
 **Links do not have a discernible name**
-Oplossing: Link text (and alternate text for images, when used as links) that is discernible, unique, and focusable improves the navigation experience for screen reader users.
+Oplossing: Link text (and alternate text for images, when used as links) that is discernible, unique, and focusable improves the navigation experience for screen reader users. Dit betekent dat je unique duidelijke namen moet geven. 
+
+<!-- Duidelijk leesbare koppeling met unieke tekst -->
+<a href="https://www.voorbeeldwebsite.com" aria-label="Ga naar de voorbeeldwebsite">Voorbeeldwebsite</a>
+
+<!-- Duidelijk leesbare afbeelding met unieke alternatieve tekst -->
+<a href="https://www.voorbeeldwebsite.com">
+    <img src="voorbeeldafbeelding.jpg" alt="Logo van de voorbeeldwebsite">
+</a>
+
 
 
 
