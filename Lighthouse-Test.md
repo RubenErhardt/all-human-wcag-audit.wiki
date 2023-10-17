@@ -27,8 +27,8 @@ Oplossing: Link text (and alternate text for images, when used as links) that is
 
 a href="https://www.voorbeeldwebsite.com" aria-label="Ga naar de voorbeeldwebsite">Voorbeeldwebsite</a 
 a href="https://www.voorbeeldwebsite.com"
-    <img src="voorbeeldafbeelding.jpg" alt="Logo van de voorbeeldwebsite">
-</a
+img src="voorbeeldafbeelding.jpg" alt="Logo van de voorbeeldwebsite">
+</a>
 
 
 
