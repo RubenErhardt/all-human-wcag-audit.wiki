@@ -6,3 +6,7 @@ Ik test drinkhut.nl, website van me vader. Al bij het beginscherm zou raak ik in
 - wel een focusring 
 
 ook is het zo dat de site gebruikt maakt van categorieën en in die categorieën heb je weer verschillende categorieën. die zijn niet klikbaar via de tab, het is een hele moeilijke website om met tab te gebruiken, ik ga dit ook zeker aangeven. 
+
+Ik heb de screenreader van windows zelf geprobeerd, het werkt half, vaak zegt die of niks of overbodige informatie, en af en toe zegt die het perfect, weinig consistentie dus. 
+
+zoals ik hierboven al zei kan ik de categorieën niet bekijken die op de mainpage staan, je zou ervoor kunnen zorgen om wel die categorieën te bekijken maar dat is wel met een omweg. voor de rest zijn een paar knoppen niet clickable zoals winkelwagentje, andere knoppen en linkjes zijn wel weer clickable, het is echt heel inconsistent en dus zo goed als niet te gebruiken. 
