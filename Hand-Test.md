@@ -10,3 +10,5 @@ ook is het zo dat de site gebruikt maakt van categorieën en in die categorieën
 Ik heb de screenreader van windows zelf geprobeerd, het werkt half, vaak zegt die of niks of overbodige informatie, en af en toe zegt die het perfect, weinig consistentie dus. 
 
 zoals ik hierboven al zei kan ik de categorieën niet bekijken die op de mainpage staan, je zou ervoor kunnen zorgen om wel die categorieën te bekijken maar dat is wel met een omweg. voor de rest zijn een paar knoppen niet clickable zoals winkelwagentje, andere knoppen en linkjes zijn wel weer clickable, het is echt heel inconsistent en dus zo goed als niet te gebruiken. 
+
+headings and landmarks ook vrij onduidelijk, de h1tjes t/m de h6jes zijn niet op goede volgorde. dit zijn mijn bevindingen 
