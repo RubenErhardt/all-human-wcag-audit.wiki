@@ -14,11 +14,11 @@ Oplossing: Screen reader users rely on frame titles to describe the contents of 
 **Form elements do not have associated labels**
 Oplossing: Labels ensure that form controls are announced properly by assistive technologies, like screen readers. Dit betekend dat labels ervoor zorgen dat screenreaders dingen als zoekbalk of quantity kan lezen. 
 
-<label for="zoekbalk">Zoekbalk:</label>
-<input type="text" id="zoekbalk" name="zoekbalk">
+label for="zoekbalk">Zoekbalk:</label>
+input type="text" id="zoekbalk" name="zoekbalk">
 
-<label for="quantity">Aantal:</label>
-<input type="number" id="quantity" name="quantity">
+label for="quantity">Aantal:</label>
+input type="number" id="quantity" name="quantity">
 
 
 **Links do not have a discernible name**
