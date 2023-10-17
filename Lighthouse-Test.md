@@ -8,7 +8,7 @@ Dit houdt in dat zooming uitstaat voor mensen, en dat dit problematisch is voor 
 Oplossing: Low-contrast text is difficult or impossible for many users to read.
 Dit houdt in dat sommige tekst of afbeeldingen slecht te zien zijn ten opzichte van de achtergrond, dit zou je kunnen oplossen door het kleurencontrast/palet beter en duidellijker te maken. 
 
-**<frame> or <iframe> elements do not have a title**
+** frame> or <iframe> elements do not have a title**
 Oplossing: Screen reader users rely on frame titles to describe the contents of frames. Dit betekent dat er geen titels zijn om het frame te beschrijven, Een titel is een belangrijk hulpmiddel voor schermlezergebruikers omdat het hen helpt de functie of het doel van het frame te begrijpen. dit zou je dus kunnen oplossen door het frame een titel te geven. _**title="example"**_
 
 **Form elements do not have associated labels**
